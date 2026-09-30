@@ -33,13 +33,22 @@ export function Experience() {
 
     const experiences = [
         {
+            company: "Miaki Media Ltd.",
+            role: "Software Engineer",
+            location: "Dhaka, Bangladesh",
+            startDate: "2026-09-01",
+            endDate: "Present",
+            description: "At Miaki Media Ltd., I build native Android apps in Kotlin for local and international clients across multiple projects. I focus on clean architecture (MVVM, Clean Architecture, Jetpack Compose, Hilt, Coroutines/Flow, Flutter, Dart, iOs), dependable delivery, and close collaboration with clients and project owners to turn business needs into polished, high-performing apps.",
+            current: true,
+        },
+        {
             company: "Jatri Service Ltd.",
             role: "Sr. Software Engineer II",
             location: "Dhaka, Bangladesh",
             startDate: "2022-01-01",
-            endDate: "Present",
-            description: "Leading the mobile development team, architecting scalable solutions, and driving feature innovation for the core logistics and ticketing platform.",
-            current: true,
+            endDate: "2026-08-01",
+            description: "At Jatri, I led Android and Flutter development for bus ticketing, car rental, and POS products serving 1M+ users and processing BDT 20M+ in daily sales. I set Kotlin, Jetpack Compose, and Clean Architecture standards across the team, built a shared design system, and improved performance and stability with Firebase Crashlytics monitoring—working with product, backend, QA, and design from planning through release.",
+            current: false,
         },
         {
             company: "Mononsoft Ltd.",
@@ -47,7 +56,7 @@ export function Experience() {
             location: "Dhaka, Bangladesh",
             startDate: "2020-08-01",
             endDate: "2022-01-01",
-            description: "Developed and maintained internal enterprise applications, focusing on sales automation and inventory management systems.",
+            description: "At Mononsoft, I developed a scalable Order Management Android app (Kotlin, MVVM, Jetpack) covering product, order, inventory, and customer workflows, handling 1,500+ orders a day. I built reliable offline/online sync with Room and Coroutines for low-connectivity field use, and managed Play Store releases end-to-end, including signing, versioning, and ProGuard/R8 optimization.",
             current: false,
         },
     ];
