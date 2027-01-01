@@ -23,6 +23,24 @@ interface Project {
 
 const projects: Project[] = [
     {
+        title: "Cockpit",
+        description:
+            "Enterprise retail management application for Grameenphone, enabling streamlined operations and retail workflows for the telecom's retail channel across Bangladesh.",
+        tags: [
+            "Android",
+            "Kotlin",
+            "Jetpack Compose",
+            "Clean Architecture",
+            "MVVM",
+            "Grameenphone",
+        ],
+        image: "/images/project-cockpit-cover.svg",
+        links: {
+            android:
+                "https://play.google.com/store/apps/details?id=retail.grameenphone.com.gpretail",
+        },
+    },
+    {
         title: "Transport Booking",
         description:
             "A comprehensive multimodal transport booking application covering bus ticketing, ride-sharing, and rental services with real-time tracking.",

@@ -38,7 +38,7 @@ export function Experience() {
             location: "Dhaka, Bangladesh",
             startDate: "2026-09-01",
             endDate: "Present",
-            description: "At Miaki Media Ltd., I build native Android apps in Kotlin for local and international clients across multiple projects. I focus on clean architecture (MVVM, Clean Architecture, Jetpack Compose, Hilt, Coroutines/Flow, Flutter, Dart, iOs), dependable delivery, and close collaboration with clients and project owners to turn business needs into polished, high-performing apps.",
+            description: "At Miaki Media Ltd., working as an Augmented Resource for Grameenphone, I develop and maintain modern native Android applications using Kotlin and Jetpack Compose, and build cross-platform apps with Flutter and Dart. I implement scalable architecture (Clean Architecture, MVVM) and modern development practices, develop AI-powered features to enhance application functionality, and collaborate with Grameenphone teams and stakeholders to deliver reliable, high-performing mobile solutions focused on performance, maintainability, security, and code quality.",
             current: true,
         },
         {
